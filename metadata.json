@@ -1,0 +1,6 @@
+{
+  "name": "SiagaLaut Lifeguard Logbook",
+  "description": "Bilingual (BM & EN) hotel, pool, beach, and ocean lifeguard operations logbook synced with Google Sheets and Google Drive, with SOP builder and LSSM/SSI license renewal support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
